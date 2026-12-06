@@ -13,7 +13,7 @@ public class EducationMod : Mod
         settings = GetSettings<EducationSettings>();
         LongEventHandler.ExecuteWhenFinished(delegate
         {
-            new Harmony("cruesoe.progressionlesseducation").PatchAll();
+            new Harmony("cruesoe.progressionlesseducation").PatchAll(typeof(EducationMod).Assembly);
         });
     }
 

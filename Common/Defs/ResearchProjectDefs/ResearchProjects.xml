@@ -46,7 +46,7 @@
     </tags>
     <prerequisites>
       <li>Ferny_NeolithicEducation</li>
-      <li MayRequireAnyOf="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
+      <li MayRequire="cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
     </prerequisites>
   </ResearchProjectDef>
   <ResearchProjectDef>
